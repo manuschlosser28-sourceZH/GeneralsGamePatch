@@ -71,3 +71,13 @@ In our first survey we asked the community what they think about addressing bugs
 ## DONATE
 
 [Donation info page](DONATE.md)
+
+
+
+
+---
+Beitrag von "ManuelZH" erster Dokumentationstest im Rahmen der Zero Hour Community Coding Journey.
+
+
+
+
